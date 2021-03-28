@@ -8,6 +8,6 @@ Nello specifico l’app avrà le seguenti funzioni:
 
 • un profilo utente, accessibile da una finestra di login, con tutti i dati relativi a comune, città, metodi di pagamento ecc. 
 
-• una schermata, ancora accessibile tramite login o tramite profilo se si è già loggiati, dove sarà possibile acquistare biglietti o abbonamenti
+• una schermata, ancora accessibile tramite login o tramite profilo se si è già loggati, dove sarà possibile acquistare biglietti o abbonamenti
 
 • una schermata informativa dove verranno visualizzate eventuali news riguardanti il mondo dei mezzi pubblici quali possono essere autobus rotti o strade chiuse che andrebbero ad allungare il tempo di arrivo alla destinazione desiderata
